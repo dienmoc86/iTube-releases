@@ -1,6 +1,6 @@
 # iTube: bản cài đặt
 
-iTube là công cụ chạy ngay trên máy tính của bạn, dành cho người làm kênh YouTube: theo dõi chủ đề đang hot, nghiên cứu từ khoá, phân tích kênh đối thủ, lập kế hoạch nội dung; bóc lời thoại, dịch, lồng tiếng Việt (và Anh, Hàn, Nhật, Trung), sửa phụ đề, review phim bằng 5 thứ tiếng, làm hàng loạt cả thư mục video, làm thumbnail, cắt Shorts và đăng thẳng lên kênh.
+iTube là công cụ chạy ngay trên máy tính của bạn, dành cho người làm kênh YouTube: theo dõi chủ đề đang hot, nghiên cứu từ khoá, phân tích kênh đối thủ, lập kế hoạch nội dung; bóc lời thoại (kể cả đọc chữ in sẵn trong hình), dịch, lồng tiếng bằng 10 thứ tiếng (Việt, Anh, Hàn, Nhật, Trung, Indonesia, Tây Ban Nha, Bồ Đào Nha, Pháp, Đức), sửa phụ đề, review phim, làm hàng loạt cả thư mục video, làm thumbnail, cắt Shorts và đăng thẳng lên kênh.
 
 Kho này chỉ chứa bộ cài và hướng dẫn, không có mã nguồn.
 
@@ -14,7 +14,7 @@ Vào mục [**Releases → Latest**](https://github.com/dienmoc86/iTube-releases
 | `Huong-dan-cai-dat-va-su-dung-iTube-x.y.z.pdf` | Hướng dẫn cài đặt và sử dụng đầy đủ (đọc bằng trình duyệt hoặc trình xem PDF) |
 | `Huong-dan-iTube-1.2.mp4` | Video hướng dẫn khoảng 9 phút |
 
-**Dùng Mac chip Apple** (M1, M2, M3, M4..., macOS 11 trở lên): tải `iTube-1.2.2-macOS-arm64.dmg` ở [bản 1.2.2](https://github.com/dienmoc86/iTube-releases/releases/tag/v1.2.2), khoảng 120 MB. Bản Mac 1.3.0 chưa có. Mac chip Intel chưa có bản cài ở đây.
+**Dùng Mac chip Apple** (M1, M2, M3, M4..., macOS 11 trở lên): tải `iTube-1.2.2-macOS-arm64.dmg` ở [bản 1.2.2](https://github.com/dienmoc86/iTube-releases/releases/tag/v1.2.2), khoảng 120 MB. Bản Mac 1.4.0 chưa có. Mac chip Intel chưa có bản cài ở đây.
 
 **Máy Windows cần có:** Windows 10 hoặc 11 bản 64-bit, trình duyệt Chrome, Edge hoặc Firefox, mạng Internet, ổ đĩa trống khoảng 330 MB cộng chỗ cho video. Không cần cài Python hay ffmpeg: bộ cài có sẵn hết.
 
