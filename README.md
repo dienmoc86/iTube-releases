@@ -11,10 +11,11 @@ Vào mục [**Releases → Latest**](https://github.com/dienmoc86/iTube-releases
 | File | Dùng để |
 |---|---|
 | `iTube-Setup-x.y.z.exe` | Bộ cài cho **Windows 10 / 11** (64-bit), khoảng 90 MB |
+| `iTube-x.y.z-macOS-arm64.dmg` | Bản cài cho **Mac chip Apple** (M1, M2, M3, M4..., macOS 11 trở lên), khoảng 120 MB |
 | `Huong-dan-cai-dat-va-su-dung-iTube-x.y.z.pdf` | Hướng dẫn cài đặt và sử dụng đầy đủ (đọc bằng trình duyệt hoặc trình xem PDF) |
 | `Huong-dan-iTube-1.2.mp4` | Video hướng dẫn khoảng 9 phút |
 
-**Dùng Mac chip Apple** (M1, M2, M3, M4..., macOS 11 trở lên): tải `iTube-1.2.2-macOS-arm64.dmg` ở [bản 1.2.2](https://github.com/dienmoc86/iTube-releases/releases/tag/v1.2.2), khoảng 120 MB. Bản Mac 1.4.0 chưa có. Mac chip Intel chưa có bản cài ở đây.
+Mac chip Intel chưa có bản cài ở đây.
 
 **Máy Windows cần có:** Windows 10 hoặc 11 bản 64-bit, trình duyệt Chrome, Edge hoặc Firefox, mạng Internet, ổ đĩa trống khoảng 330 MB cộng chỗ cho video. Không cần cài Python hay ffmpeg: bộ cài có sẵn hết.
 
@@ -30,7 +31,7 @@ Bộ cài không hỏi quyền quản trị. Lần sau mở iTube bằng biểu 
 
 ## Cài đặt trên Mac (chip Apple)
 
-1. Tải `iTube-1.2.2-macOS-arm64.dmg` ở [bản 1.2.2](https://github.com/dienmoc86/iTube-releases/releases/tag/v1.2.2), bấm đúp file đó, kéo biểu tượng iTube vào thư mục **Applications**.
+1. Tải `iTube-x.y.z-macOS-arm64.dmg` ở trên, bấm đúp file đó, kéo biểu tượng iTube vào thư mục **Applications**.
 2. Mở iTube trong Applications. Lần đầu macOS chặn và báo *không xác minh được nhà phát triển*: vào **Cài đặt hệ thống > Quyền riêng tư & Bảo mật**, kéo xuống mục Bảo mật, bấm **Vẫn mở** cạnh dòng nói về iTube. Chỉ làm một lần. Khung này hiện vì app chưa ký số, không phải vì có virus.
 3. iTube mở trong trình duyệt, không có cửa sổ riêng. Muốn thoát: vào **Cài đặt > Thoát iTube**.
 4. Cài ffmpeg để xử lý video: mở Terminal, gõ `brew install ffmpeg`, chờ xong rồi mở lại iTube. Chưa có Homebrew thì cài ở [brew.sh](https://brew.sh).
