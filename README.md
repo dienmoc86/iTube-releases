@@ -15,7 +15,7 @@ Vào mục [**Releases → Latest**](https://github.com/dienmoc86/iTube-releases
 | `Huong-dan-cai-dat-va-su-dung-iTube-x.y.z.pdf` | Hướng dẫn cài đặt và sử dụng đầy đủ (đọc bằng trình duyệt hoặc trình xem PDF) |
 | `Huong-dan-iTube-1.2.mp4` | Video hướng dẫn khoảng 9 phút |
 
-Mac chip Intel chưa có bản cài ở đây.
+**Mac chip Apple:** bản mới nhất là 1.4.0, tải `iTube-1.4.0-macOS-arm64.dmg` ở [trang bản 1.4.0](https://github.com/dienmoc86/iTube-releases/releases/tag/v1.4.0) (bản Mac có thể ra sau bản Windows). Mac chip Intel chưa có bản cài ở đây.
 
 **Máy Windows cần có:** Windows 10 hoặc 11 bản 64-bit, trình duyệt Chrome, Edge hoặc Firefox, mạng Internet, ổ đĩa trống khoảng 330 MB cộng chỗ cho video. Không cần cài Python hay ffmpeg: bộ cài có sẵn hết.
 
@@ -25,13 +25,13 @@ Mac chip Intel chưa có bản cài ở đây.
 
 1. Tải `iTube-Setup-x.y.z.exe` ở trên, bấm đúp file đó.
 2. Windows hiện khung xanh *"Windows đã bảo vệ máy tính của bạn"*: bấm **Thông tin bổ sung** → **Vẫn chạy**. Khung này hiện vì bộ cài chưa ký số, không phải vì có virus.
-3. Bấm **Cài đặt**, chờ khoảng nửa phút, bấm **Xong**. iTube tự mở trong trình duyệt sau khoảng 10 giây.
+3. Bấm **Tiếp**, rồi **Cài đặt**, chờ khoảng nửa phút, bấm **Xong**. iTube tự mở trong trình duyệt sau khoảng 10 giây.
 
 Bộ cài không hỏi quyền quản trị. Lần sau mở iTube bằng biểu tượng trên màn hình hoặc menu Start.
 
 ## Cài đặt trên Mac (chip Apple)
 
-1. Tải `iTube-x.y.z-macOS-arm64.dmg` ở trên, bấm đúp file đó, kéo biểu tượng iTube vào thư mục **Applications**.
+1. Tải `iTube-1.4.0-macOS-arm64.dmg` ở [trang bản 1.4.0](https://github.com/dienmoc86/iTube-releases/releases/tag/v1.4.0), bấm đúp file đó, kéo biểu tượng iTube vào thư mục **Applications**.
 2. Mở iTube trong Applications. Lần đầu macOS chặn và báo *không xác minh được nhà phát triển*: vào **Cài đặt hệ thống > Quyền riêng tư & Bảo mật**, kéo xuống mục Bảo mật, bấm **Vẫn mở** cạnh dòng nói về iTube. Chỉ làm một lần. Khung này hiện vì app chưa ký số, không phải vì có virus.
 3. iTube mở trong trình duyệt, không có cửa sổ riêng. Muốn thoát: vào **Cài đặt > Thoát iTube**.
 4. Cài ffmpeg để xử lý video: mở Terminal, gõ `brew install ffmpeg`, chờ xong rồi mở lại iTube. Chưa có Homebrew thì cài ở [brew.sh](https://brew.sh).
@@ -50,7 +50,7 @@ Mỗi key gắn với một máy, thường có hạn 12 tháng. Gần hết h�
 
 ## Cập nhật bản mới
 
-**Windows:** tải bộ cài mới ở trên, bấm đúp, bấm **Cài đặt** rồi **Xong**. Không cần gỡ bản cũ. Dự án, cài đặt, key và các gói Cài thêm được giữ nguyên.
+**Windows:** tải bộ cài mới ở trên, bấm đúp, bấm **Tiếp**, **Cài đặt** rồi **Xong**. Không cần gỡ bản cũ. Dự án, cài đặt, key và các gói Cài thêm được giữ nguyên.
 
 **Mac:** thoát iTube, tải file `.dmg` mới, kéo iTube vào **Applications** và chọn **Thay thế**. Dự án, cài đặt và key được giữ nguyên.
 
